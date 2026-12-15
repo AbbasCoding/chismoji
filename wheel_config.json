@@ -5,8 +5,8 @@
     "rewards": [
       {
         "id": 1,
-        "amount": 9999999999,
-        "weight": 100
+        "amount": 20,
+        "weight": 40
       },
       {
         "id": 2,
