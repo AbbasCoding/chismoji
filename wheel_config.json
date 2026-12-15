@@ -1,16 +1,16 @@
 {
   "wheel": {
     "enabled": true,
-    "daily_limit": 1,
+    "cooldown_hours": 3,
     "rewards": [
       {
         "id": 1,
-        "amount": 10,
+        "amount": 20,
         "weight": 40
       },
       {
         "id": 2,
-        "amount": 20,
+        "amount": 40,
         "weight": 30
       },
       {
@@ -26,7 +26,12 @@
       {
         "id": 5,
         "amount": 500,
-        "weight": 2
+        "weight": 5
+      },
+      {
+        "id": 6,
+        "amount": 1000,
+        "weight": 1
       }
     ]
   }
