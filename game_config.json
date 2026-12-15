@@ -1,4 +1,3 @@
-
 {
   "game_actions": [
     {
@@ -13,5 +12,9 @@
       "id": "reveal_answer",
       "cost": 150
     }
-  ]
+  ],
+  "level_rewards": {
+    "first_completion": 25,
+    "replay_completion": 5
+  }
 }
