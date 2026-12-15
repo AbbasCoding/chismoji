@@ -4,44 +4,44 @@
     {
       "id": "Gold100",
       "amount": 100,
-      "price": 10000,
+      "price": 2000,
       "title": "100 سکه طلا",
       "discount": 0
     },
     {
       "id": "Gold300",
       "amount": 300,
-      "price": 27000,
+      "price": 5400,
       "title": "300 سکه طلا",
       "discount": 10
     },
     {
       "id": "Gold500",
       "amount": 500,
-      "price": 42000,
+      "price": 8500,
       "title": "500 سکه طلا",
-      "discount": 16
+      "discount": 15
     },
     {
       "id": "Gold1000",
       "amount": 1000,
-      "price": 75000,
+      "price": 16000,
       "title": "1000 سکه طلا",
-      "discount": 25
+      "discount": 20
     },
     {
       "id": "Gold5000",
       "amount": 5000,
-      "price": 300000,
+      "price": 70000,
       "title": "5000 سکه طلا",
-      "discount": 40
+      "discount": 30
     },
     {
       "id": "Gold10000",
       "amount": 10000,
-      "price": 400000,
+      "price": 120000,
       "title": "10000 سکه طلا",
-      "discount": 60
+      "discount": 40
     }
   ]
 }
