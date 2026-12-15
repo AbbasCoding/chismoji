@@ -2,7 +2,7 @@
   "game_actions": [
     {
       "id": "reveal_letter",
-      "cost": 500
+      "cost": 50
     },
     {
       "id": "remove_extra_letters",
@@ -14,7 +14,7 @@
     }
   ],
   "level_rewards": {
-    "first_completion": 250,
-    "replay_completion": 500
+    "first_completion": 25,
+    "replay_completion": 5
   }
 }
