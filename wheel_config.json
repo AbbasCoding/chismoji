@@ -1,7 +1,7 @@
 {
   "wheel": {
     "enabled": true,
-    "cooldown_hours": 3,
+    "cooldown_hours": 1,
     "rewards": [
       {
         "id": 1,
@@ -31,7 +31,7 @@
       {
         "id": 6,
         "amount": 1000,
-        "weight": 1
+        "weight": 100
       }
     ]
   }
