@@ -15,6 +15,6 @@
   ],
   "level_rewards": {
     "first_completion": 25,
-    "replay_completion": 5
+    "replay_completion": 500
   }
 }
