@@ -1,0 +1,17 @@
+
+{
+  "game_actions": [
+    {
+      "id": "reveal_letter",
+      "cost": 50
+    },
+    {
+      "id": "remove_extra_letters",
+      "cost": 100
+    },
+    {
+      "id": "reveal_answer",
+      "cost": 150
+    }
+  ]
+}
